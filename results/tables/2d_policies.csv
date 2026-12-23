@@ -1,0 +1,5 @@
+policy,efficiency,efficiency_atypical,rmse,rmse_atypical,mse_minus_static,mse_diff_se
+Static Bayesian L-optimal,0.80767,0.72197,2.299,2.7124,0,0
+Plug-in adaptive,0.87289,0.81415,2.094,2.2622,-0.90059,0.22308
+Imitation policy,0.8617,0.82326,2.113,2.2633,-0.82052,0.24956
+Clairvoyant (not attainable),0.91982,0.88751,2.0452,2.1415,-1.1025,0.25386

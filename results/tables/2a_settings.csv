@@ -1,0 +1,6 @@
+setting,value
+seed,13173
+n_draws,300
+n_seasons,2000
+n_repeats,20
+admissible_schedules,12323

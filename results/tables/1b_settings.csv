@@ -1,0 +1,5 @@
+setting,value
+seed,13173
+n_random,500
+n_sim,4000
+restarts,4

@@ -1,0 +1,4 @@
+rule,all,plot effect only,separable,non-separable
+AIC,0.655,0.90541,0.74648,0.2
+BIC,0.4775,1,0.30282,0
+Classifier (Example 3D),0.895,0.90541,0.91549,0.85455

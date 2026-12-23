@@ -1,0 +1,8 @@
+setting,value
+seed,13173
+n_random,50
+n_sim,4000
+restarts,3
+patience,4000
+n_draws,400
+zone_sizes,61/40/41

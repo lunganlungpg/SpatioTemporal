@@ -1,0 +1,5 @@
+setting,value
+seed,13173.0
+n_trials,600.0
+restarts,4.0
+expected_gain_under_assumed_model,1.056

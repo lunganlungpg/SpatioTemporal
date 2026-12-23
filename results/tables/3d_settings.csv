@@ -1,0 +1,8 @@
+setting,value
+seed,13173
+n_train,1000
+n_test,400
+test_trials_by_family,148/142/110
+classifier_right_aic_wrong,110
+classifier_wrong_aic_right,14
+converged_M2_M3_M4,1.000/1.000/1.000

@@ -1,0 +1,5 @@
+fields,scenario,covariate_fit,own_remainder,remainder_3x3
+main,calm,0.9392,-0.01405,0.15218
+main,rough,0.7929,0.0075951,0.099116
+with smooth surface,calm,0.86768,0.024458,0.74227
+with smooth surface,rough,0.72355,0.029716,0.47986

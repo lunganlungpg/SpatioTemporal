@@ -1,0 +1,7 @@
+setting,value
+seed,13173.0
+n_plots,2000.0
+n_particles,20000.0
+n_design,150.0
+share_atypical,0.217
+median_ess,1046.0

@@ -1,0 +1,19 @@
+design,zone,0,40,80,120,160,200
+Strip trial (one rate per column),low EC,7,8,11,12,14,9
+Strip trial (one rate per column),mid EC,8,9,9,9,0,5
+Strip trial (one rate per column),high EC,10,9,6,6,5,5
+Completely randomized,low EC,9,7,12,11,12,10
+Completely randomized,mid EC,7,8,8,6,5,6
+Completely randomized,high EC,8,9,4,7,6,7
+Zone-stratified randomized,low EC,11,10,10,10,10,10
+Zone-stratified randomized,mid EC,7,7,7,7,6,6
+Zone-stratified randomized,high EC,7,7,7,7,7,6
+"Optimized placement, equal replication",low EC,11,15,4,11,15,5
+"Optimized placement, equal replication",mid EC,7,9,4,8,8,4
+"Optimized placement, equal replication",high EC,7,0,16,5,0,13
+"Optimized placement and rates, >= 4 rates per zone",low EC,20,0,11,8,0,22
+"Optimized placement and rates, >= 4 rates per zone",mid EC,12,0,9,4,0,15
+"Optimized placement and rates, >= 4 rates per zone",high EC,6,0,15,4,0,16
+"Optimized placement and rates, unconstrained",low EC,20,0,12,7,0,22
+"Optimized placement and rates, unconstrained",mid EC,12,0,10,3,0,15
+"Optimized placement and rates, unconstrained",high EC,7,0,19,1,0,14

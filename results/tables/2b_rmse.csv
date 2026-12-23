@@ -1,0 +1,5 @@
+policy,dates,rmse_all,rmse_typical,rmse_atypical,mse_diff_adaptive,mse_diff_se
+Equally spaced,20 60 100 140,3.3453,3.2496,3.67,-4.762,0.4335
+Pilot schedule,50 70 80 140,2.6669,2.4541,3.3234,-0.68307,0.30543
+Static Bayesian D-optimal,50 65 85 140,2.6391,2.4909,3.116,-0.53585,0.19878
+Adaptive receding-horizon,varies,2.5356,2.4555,2.8057,0,0

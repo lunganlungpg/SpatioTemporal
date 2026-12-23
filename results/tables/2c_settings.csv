@@ -1,0 +1,5 @@
+setting,value
+seed,13173
+n_draws,400
+n_sim,20000
+n_starts,20

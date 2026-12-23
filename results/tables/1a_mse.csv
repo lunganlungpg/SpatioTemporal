@@ -1,0 +1,13 @@
+layout,analysis,mse,se,rel_efficiency
+Random RCBD,RCBD ANOVA,0.74708,0.013543,1
+Random RCBD,AR1 x AR1 GLS,0.44004,0.0064948,1.6978
+Random RCBD,GP-informed GLS,0.32155,0.0018451,2.3234
+A-optimal under AR1 x AR1,RCBD ANOVA,0.73121,0.016709,1.0217
+A-optimal under AR1 x AR1,AR1 x AR1 GLS,0.43243,0.0082275,1.7276
+A-optimal under AR1 x AR1,GP-informed GLS,0.31638,0.0024442,2.3613
+A-optimal under V_GP,RCBD ANOVA,0.70751,0.017027,1.0559
+A-optimal under V_GP,AR1 x AR1 GLS,0.41728,0.0075833,1.7904
+A-optimal under V_GP,GP-informed GLS,0.31343,0.0020391,2.3835
+Balanced on the GP trend map,RCBD ANOVA,0.41379,0.0086677,1.8055
+Balanced on the GP trend map,AR1 x AR1 GLS,0.35133,0.0068363,2.1264
+Balanced on the GP trend map,GP-informed GLS,0.3253,0.0027252,2.2966

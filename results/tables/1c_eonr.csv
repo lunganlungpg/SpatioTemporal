@@ -1,0 +1,7 @@
+design,mean_var_eonr,rmse_low_ec,rmse_mid_ec,rmse_high_ec
+Strip trial (one rate per column),234.74,12.29,9.7675,18.954
+Completely randomized,115.83,7.1652,5.9618,14.164
+Zone-stratified randomized,106.8,7.0088,5.8006,13.544
+"Optimized placement, equal replication",56.798,6.7936,5.4425,8.7966
+"Optimized placement and rates, >= 4 rates per zone",47.345,4.7596,4.1056,9.1886
+"Optimized placement and rates, unconstrained",46.799,4.9417,4.0152,8.74

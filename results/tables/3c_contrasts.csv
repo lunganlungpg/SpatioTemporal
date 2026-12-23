@@ -1,0 +1,7 @@
+schedule,analysis,rmse,coverage,coverage_se,mse_vs_first_row,mse_diff_se,converged
+"Every 30 days (20, 50, 80, 110, 140)",RCBD ANOVA,3.0671,0.94987,0.0024729,0,0,1
+"Every 30 days (20, 50, 80, 110, 140)",AR1 x AR1 REML,3.2302,0.89874,0.0037306,1.0272,0.11646,1
+"Every 30 days (20, 50, 80, 110, 140)",AR1 x AR1 REML + stage-1 variances,3.079,0.92505,0.0029004,0.073192,0.11278,1
+"Bayesian L-optimal, 2A (40, 60, 70, 90, 140)",RCBD ANOVA,2.6991,0.9498,0.0025057,-2.1217,0.20775,1
+"Bayesian L-optimal, 2A (40, 60, 70, 90, 140)",AR1 x AR1 REML,2.7412,0.9026,0.0037554,-1.8929,0.22665,1
+"Bayesian L-optimal, 2A (40, 60, 70, 90, 140)",AR1 x AR1 REML + stage-1 variances,2.6254,0.92285,0.0030776,-2.5139,0.20667,1

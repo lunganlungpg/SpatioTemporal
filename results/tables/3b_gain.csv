@@ -1,0 +1,10 @@
+field,analysis,mse_random,mse_optimized,gain,gain_se,coverage_random,coverage_optimized,converged
+AR1 x AR1 (as assumed),RCBD ANOVA,0.81179,0.77976,1.0411,0.015107,0.95083,0.95959,1
+AR1 x AR1 (as assumed),AR1 x AR1 REML,0.6962,0.65427,1.0641,0.017941,0.91321,0.91789,1
+AR1 x AR1 (as assumed),2-D P-spline,0.72215,0.67002,1.0778,0.016272,0.92666,0.93667,1
+Smooth large-scale trend,RCBD ANOVA,0.573,0.52938,1.0824,0.017536,0.94802,0.95968,1
+Smooth large-scale trend,AR1 x AR1 REML,0.42556,0.40155,1.0598,0.018083,0.91576,0.91493,1
+Smooth large-scale trend,2-D P-spline,0.40641,0.38637,1.0519,0.017098,0.92943,0.93131,1
+Patchy short-range,RCBD ANOVA,0.88071,0.8332,1.057,0.016515,0.94831,0.95759,1
+Patchy short-range,AR1 x AR1 REML,0.66,0.60741,1.0866,0.018143,0.91646,0.91446,1
+Patchy short-range,2-D P-spline,0.71985,0.65333,1.1018,0.018627,0.92089,0.92613,1

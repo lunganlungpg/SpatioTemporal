@@ -1,0 +1,5 @@
+model,chosen_by_aic,mse_average,mse_average_se,reported_variance,coverage_average,coverage_average_se,coverage_average_t33,mse_final,coverage_final,converged
+"M1 independent, variance per date",0.0025,0.33853,0.0076802,0.15149,0.8075,0.0052263,0.82455,0.79774,0.93371,1
+M2 plot effect (split-plot in time),0.2675,0.33853,0.0076802,0.32476,0.93837,0.0032878,0.94663,0.79774,0.90716,1
+M3 separable,0.5175,0.28889,0.0068358,0.23858,0.9183,0.0038639,0.92792,0.69623,0.92466,1
+M4 non-separable (true form),0.2125,0.30075,0.0074514,0.24499,0.91807,0.0039269,0.9286,0.72071,0.91841,1

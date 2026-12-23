@@ -1,0 +1,5 @@
+rule,coverage,coverage_se,plot effect only,separable,non-separable,half_width
+"Wald, 1.96",0.92947,0.0038409,0.93428,0.94025,0.90909,0.92244
+"t with 33 d.f., 2.03",0.93886,0.0035815,0.9438,0.94857,0.9197,0.95751
+"One simulated constant, 2.13",0.94989,0.0032874,0.95383,0.95913,0.93264,1.0038
+"Learned from the diagnostics, 1.55 to 2.64",0.94731,0.0032757,0.94308,0.96201,0.93402,0.97839

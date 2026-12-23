@@ -1,0 +1,5 @@
+design,timings,sd_optimum,c_efficiency,rmse,p_within_5d
+Locally c-optimal at the prior mean,"25:8, 30:4, 60:12",5.2504,0.1734,7.2781,0.7814
+Five equally spaced timings,"20:5, 30:5, 40:5, 50:5, 60:4",2.699,0.65613,2.8553,0.93525
+"Three timings, D-optimal","20:8, 40:8, 60:8",2.2743,0.92409,2.3733,0.958
+Bayesian c-optimal for t*,"20:5, 35:2, 40:7, 60:10",2.1863,1,2.3115,0.96075

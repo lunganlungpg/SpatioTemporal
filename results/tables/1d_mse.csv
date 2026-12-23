@@ -1,0 +1,15 @@
+scenario,score,mse,se,corr_with_truth
+calm,Random RCBD,0.71828,0.0090872,
+calm,"Last season's map, unsmoothed",0.52057,0.0063518,0.7682
+calm,GP trend map (Example 1A),0.40955,0.0049117,0.9117
+calm,Covariate fit + smoothed remainder (no library),0.40061,0.004019,0.92094
+calm,Learned score (Example 1D),0.38307,0.0034233,0.9424
+calm,"Learned score, library from the other scenario",0.38931,0.0036499,0.93158
+calm,True fertility (not attainable),0.33012,0.0016248,1
+rough,Random RCBD,1.0265,0.0071881,
+rough,"Last season's map, unsmoothed",0.89222,0.010016,0.64431
+rough,GP trend map (Example 1A),0.80276,0.0089502,0.7635
+rough,Covariate fit + smoothed remainder (no library),0.76102,0.0071869,0.81969
+rough,Learned score (Example 1D),0.73315,0.0063928,0.8676
+rough,"Learned score, library from the other scenario",0.72253,0.0058593,0.88051
+rough,True fertility (not attainable),0.62195,0.0021119,1

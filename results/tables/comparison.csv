@@ -1,0 +1,207 @@
+example,objective,row,quantity,pilot,this_repository,ratio
+1a,1,Random RCBD / RCBD ANOVA,mse,0.699,0.7471,1.069
+1a,1,Random RCBD / AR1 x AR1 GLS,mse,0.348,0.44,1.264
+1a,1,Random RCBD / GP-informed GLS,mse,0.305,0.3216,1.054
+1a,1,A-optimal under AR1 x AR1 / RCBD ANOVA,mse,0.719,0.7312,1.017
+1a,1,A-optimal under AR1 x AR1 / AR1 x AR1 GLS,mse,0.33,0.4324,1.31
+1a,1,A-optimal under AR1 x AR1 / GP-informed GLS,mse,0.293,0.3164,1.08
+1a,1,A-optimal under V_GP / RCBD ANOVA,mse,0.702,0.7075,1.008
+1a,1,A-optimal under V_GP / AR1 x AR1 GLS,mse,0.328,0.4173,1.272
+1a,1,A-optimal under V_GP / GP-informed GLS,mse,0.294,0.3134,1.066
+1a,1,Balanced on the GP trend map / RCBD ANOVA,mse,0.398,0.4138,1.04
+1a,1,Balanced on the GP trend map / AR1 x AR1 GLS,mse,0.315,0.3513,1.115
+1a,1,Balanced on the GP trend map / GP-informed GLS,mse,0.308,0.3253,1.056
+1b,1,Random RCBD,mean_variance,0.396,0.3948,0.997
+1b,1,A-optimal for OLS,mean_variance,0.345,0.3456,1.002
+1b,1,Minimax spatially balanced,mean_variance,0.347,0.3478,1.002
+1b,1,Random RCBD,worst_ratio,1.33,1.336,1.005
+1b,1,A-optimal for OLS,worst_ratio,0.95,0.9399,0.9894
+1b,1,Minimax spatially balanced,worst_ratio,0.94,0.9351,0.9948
+1b,1,Random RCBD,worst_size,0.088,0.08822,1.002
+1b,1,A-optimal for OLS,worst_size,0.044,0.04349,0.9885
+1b,1,Minimax spatially balanced,worst_size,0.043,0.04298,0.9996
+1c,1,Strip trial (one rate per column),mean_var_eonr,423,234.7,0.5549
+1c,1,Completely randomized,mean_var_eonr,155,115.8,0.7473
+1c,1,Zone-stratified randomized,mean_var_eonr,148,106.8,0.7216
+1c,1,"Optimized placement, equal replication",mean_var_eonr,93,56.8,0.6107
+1c,1,"Optimized placement and rates, unconstrained",mean_var_eonr,68,46.8,0.6882
+1c,1,Strip trial (one rate per column),rmse_low_ec,12.1,12.29,1.016
+1c,1,Completely randomized,rmse_low_ec,6.6,7.165,1.086
+1c,1,Zone-stratified randomized,rmse_low_ec,6.3,7.009,1.113
+1c,1,"Optimized placement, equal replication",rmse_low_ec,5.2,6.794,1.306
+1c,1,"Optimized placement and rates, unconstrained",rmse_low_ec,5,4.942,0.9883
+1c,1,Strip trial (one rate per column),rmse_mid_ec,6.2,9.768,1.575
+1c,1,Completely randomized,rmse_mid_ec,4.5,5.962,1.325
+1c,1,Zone-stratified randomized,rmse_mid_ec,4.3,5.801,1.349
+1c,1,"Optimized placement, equal replication",rmse_mid_ec,3.8,5.442,1.432
+1c,1,"Optimized placement and rates, unconstrained",rmse_mid_ec,3.6,4.015,1.115
+1c,1,Strip trial (one rate per column),rmse_high_ec,29.3,18.95,0.6469
+1c,1,Completely randomized,rmse_high_ec,13.2,14.16,1.073
+1c,1,Zone-stratified randomized,rmse_high_ec,12.2,13.54,1.11
+1c,1,"Optimized placement, equal replication",rmse_high_ec,8.2,8.797,1.073
+1c,1,"Optimized placement and rates, unconstrained",rmse_high_ec,7.3,8.74,1.197
+1d,1,calm / Random RCBD,mse,0.698,0.7183,1.029
+1d,1,"calm / Last season's map, unsmoothed",mse,0.515,0.5206,1.011
+1d,1,calm / GP trend map (Example 1A),mse,0.406,0.4096,1.009
+1d,1,calm / Covariate fit + smoothed remainder (no library),mse,0.405,0.4006,0.9892
+1d,1,calm / Learned score (Example 1D),mse,0.382,0.3831,1.003
+1d,1,calm / True fertility (not attainable),mse,0.326,0.3301,1.013
+1d,1,rough / Random RCBD,mse,0.984,1.026,1.043
+1d,1,"rough / Last season's map, unsmoothed",mse,0.853,0.8922,1.046
+1d,1,rough / GP trend map (Example 1A),mse,0.776,0.8028,1.034
+1d,1,rough / Covariate fit + smoothed remainder (no library),mse,0.763,0.761,0.9974
+1d,1,rough / Learned score (Example 1D),mse,0.69,0.7331,1.063
+1d,1,"rough / Learned score, library from the other scenario",mse,0.695,0.7225,1.04
+1d,1,rough / True fertility (not attainable),mse,0.617,0.622,1.008
+1d,1,"calm / Last season's map, unsmoothed",corr_with_truth,0.77,0.7682,0.9977
+1d,1,calm / GP trend map (Example 1A),corr_with_truth,0.91,0.9117,1.002
+1d,1,calm / Covariate fit + smoothed remainder (no library),corr_with_truth,0.91,0.9209,1.012
+1d,1,calm / Learned score (Example 1D),corr_with_truth,0.94,0.9424,1.003
+1d,1,"rough / Last season's map, unsmoothed",corr_with_truth,0.65,0.6443,0.9912
+1d,1,rough / GP trend map (Example 1A),corr_with_truth,0.77,0.7635,0.9916
+1d,1,rough / Covariate fit + smoothed remainder (no library),corr_with_truth,0.81,0.8197,1.012
+1d,1,rough / Learned score (Example 1D),corr_with_truth,0.9,0.8676,0.964
+2a,2,Every 20 days from 30 DAS,se_contrast,2.11,2.202,1.044
+2a,2,Locally D-optimal (t0 = 60),se_contrast,2.04,2.1,1.029
+2a,2,Bayesian L-optimal,se_contrast,1.79,1.856,1.037
+2a,2,Every 20 days from 30 DAS,l_efficiency,0.72,0.7104,0.9866
+2a,2,Locally D-optimal (t0 = 60),l_efficiency,0.77,0.781,1.014
+2a,2,Bayesian L-optimal,l_efficiency,1,1,1
+2a,2,Every 20 days from 30 DAS,rmse,2.96,3.202,1.082
+2a,2,Locally D-optimal (t0 = 60),rmse,2.45,2.787,1.137
+2a,2,Bayesian L-optimal,rmse,1.95,2.133,1.094
+2b,2,Equally spaced,rmse_all,3.37,3.345,0.9927
+2b,2,Pilot schedule,rmse_all,2.67,2.667,0.9988
+2b,2,Static Bayesian D-optimal,rmse_all,2.6,2.639,1.015
+2b,2,Adaptive receding-horizon,rmse_all,2.47,2.536,1.027
+2b,2,Equally spaced,rmse_typical,3.18,3.25,1.022
+2b,2,Pilot schedule,rmse_typical,2.42,2.454,1.014
+2b,2,Static Bayesian D-optimal,rmse_typical,2.47,2.491,1.008
+2b,2,Adaptive receding-horizon,rmse_typical,2.44,2.455,1.006
+2b,2,Equally spaced,rmse_atypical,3.96,3.67,0.9268
+2b,2,Pilot schedule,rmse_atypical,3.4,3.323,0.9775
+2b,2,Static Bayesian D-optimal,rmse_atypical,3.02,3.116,1.032
+2b,2,Adaptive receding-horizon,rmse_atypical,2.58,2.806,1.087
+2c,2,Locally c-optimal at the prior mean,sd_optimum,4.23,5.25,1.241
+2c,2,Five equally spaced timings,sd_optimum,2.45,2.699,1.102
+2c,2,"Three timings, D-optimal",sd_optimum,2.06,2.274,1.104
+2c,2,Bayesian c-optimal for t*,sd_optimum,1.97,2.186,1.11
+2c,2,Locally c-optimal at the prior mean,c_efficiency,0.22,0.1734,0.7882
+2c,2,Five equally spaced timings,c_efficiency,0.64,0.6561,1.025
+2c,2,"Three timings, D-optimal",c_efficiency,0.92,0.9241,1.004
+2c,2,Bayesian c-optimal for t*,c_efficiency,1,1,1
+2c,2,Locally c-optimal at the prior mean,rmse,7.46,7.278,0.9756
+2c,2,Five equally spaced timings,rmse,2.89,2.855,0.988
+2c,2,"Three timings, D-optimal",rmse,2.43,2.373,0.9767
+2c,2,Bayesian c-optimal for t*,rmse,2.44,2.312,0.9473
+2c,2,Locally c-optimal at the prior mean,p_within_5d,0.78,0.7814,1.002
+2c,2,Five equally spaced timings,p_within_5d,0.93,0.9353,1.006
+2c,2,"Three timings, D-optimal",p_within_5d,0.95,0.958,1.008
+2c,2,Bayesian c-optimal for t*,p_within_5d,0.96,0.9607,1.001
+2d,2,Static Bayesian L-optimal,efficiency,0.8,0.8077,1.01
+2d,2,Plug-in adaptive,efficiency,0.896,0.8729,0.9742
+2d,2,Imitation policy,efficiency,0.893,0.8617,0.9649
+2d,2,Clairvoyant (not attainable),efficiency,0.915,0.9198,1.005
+2d,2,Static Bayesian L-optimal,efficiency_atypical,0.733,0.722,0.985
+2d,2,Plug-in adaptive,efficiency_atypical,0.862,0.8142,0.9445
+2d,2,Imitation policy,efficiency_atypical,0.86,0.8233,0.9573
+2d,2,Clairvoyant (not attainable),efficiency_atypical,0.885,0.8875,1.003
+2d,2,Static Bayesian L-optimal,rmse,2.15,2.299,1.069
+2d,2,Plug-in adaptive,rmse,2,2.094,1.047
+2d,2,Imitation policy,rmse,2.03,2.113,1.041
+2d,2,Clairvoyant (not attainable),rmse,1.9,2.045,1.076
+2d,2,Static Bayesian L-optimal,rmse_atypical,2.54,2.712,1.068
+2d,2,Plug-in adaptive,rmse_atypical,2.19,2.262,1.033
+2d,2,Imitation policy,rmse_atypical,2.29,2.263,0.9883
+2d,2,Clairvoyant (not attainable),rmse_atypical,2.1,2.142,1.02
+3a,3,M2 plot effect (split-plot in time),chosen_by_aic,0.16,0.2675,1.672
+3a,3,M3 separable,chosen_by_aic,0.58,0.5175,0.8922
+3a,3,M4 non-separable (true form),chosen_by_aic,0.26,0.2125,0.8173
+3a,3,"M1 independent, variance per date",mse_average,0.312,0.3385,1.085
+3a,3,M2 plot effect (split-plot in time),mse_average,0.312,0.3385,1.085
+3a,3,M3 separable,mse_average,0.259,0.2889,1.115
+3a,3,M4 non-separable (true form),mse_average,0.261,0.3008,1.152
+3a,3,"M1 independent, variance per date",reported_variance,0.128,0.1515,1.184
+3a,3,M2 plot effect (split-plot in time),reported_variance,0.31,0.3248,1.048
+3a,3,M3 separable,reported_variance,0.203,0.2386,1.175
+3a,3,M4 non-separable (true form),reported_variance,0.215,0.245,1.139
+3a,3,"M1 independent, variance per date",coverage_average,0.79,0.8075,1.022
+3a,3,M2 plot effect (split-plot in time),coverage_average,0.94,0.9384,0.9983
+3a,3,M3 separable,coverage_average,0.9,0.9183,1.02
+3a,3,M4 non-separable (true form),coverage_average,0.92,0.9181,0.9979
+3a,3,"M1 independent, variance per date",mse_final,0.626,0.7977,1.274
+3a,3,M2 plot effect (split-plot in time),mse_final,0.626,0.7977,1.274
+3a,3,M3 separable,mse_final,0.509,0.6962,1.368
+3a,3,M4 non-separable (true form),mse_final,0.505,0.7207,1.427
+3a,3,"M1 independent, variance per date",coverage_final,0.94,0.9337,0.9933
+3a,3,M2 plot effect (split-plot in time),coverage_final,0.95,0.9072,0.9549
+3a,3,M3 separable,coverage_final,0.92,0.9247,1.005
+3a,3,M4 non-separable (true form),coverage_final,0.92,0.9184,0.9983
+3b,3,AR1 x AR1 (as assumed) / RCBD ANOVA,mse_random,0.802,0.8118,1.012
+3b,3,AR1 x AR1 (as assumed) / AR1 x AR1 REML,mse_random,0.685,0.6962,1.016
+3b,3,AR1 x AR1 (as assumed) / 2-D P-spline,mse_random,0.733,0.7221,0.9852
+3b,3,Smooth large-scale trend / RCBD ANOVA,mse_random,0.548,0.573,1.046
+3b,3,Smooth large-scale trend / AR1 x AR1 REML,mse_random,0.41,0.4256,1.038
+3b,3,Smooth large-scale trend / 2-D P-spline,mse_random,0.395,0.4064,1.029
+3b,3,Patchy short-range / RCBD ANOVA,mse_random,0.874,0.8807,1.008
+3b,3,Patchy short-range / AR1 x AR1 REML,mse_random,0.643,0.66,1.026
+3b,3,Patchy short-range / 2-D P-spline,mse_random,0.714,0.7198,1.008
+3b,3,AR1 x AR1 (as assumed) / RCBD ANOVA,mse_optimized,0.769,0.7798,1.014
+3b,3,AR1 x AR1 (as assumed) / AR1 x AR1 REML,mse_optimized,0.644,0.6543,1.016
+3b,3,AR1 x AR1 (as assumed) / 2-D P-spline,mse_optimized,0.675,0.67,0.9926
+3b,3,Smooth large-scale trend / RCBD ANOVA,mse_optimized,0.518,0.5294,1.022
+3b,3,Smooth large-scale trend / AR1 x AR1 REML,mse_optimized,0.395,0.4016,1.017
+3b,3,Smooth large-scale trend / 2-D P-spline,mse_optimized,0.38,0.3864,1.017
+3b,3,Patchy short-range / RCBD ANOVA,mse_optimized,0.819,0.8332,1.017
+3b,3,Patchy short-range / AR1 x AR1 REML,mse_optimized,0.601,0.6074,1.011
+3b,3,Patchy short-range / 2-D P-spline,mse_optimized,0.661,0.6533,0.9884
+3b,3,AR1 x AR1 (as assumed) / RCBD ANOVA,gain,1.04,1.041,1.001
+3b,3,AR1 x AR1 (as assumed) / AR1 x AR1 REML,gain,1.06,1.064,1.004
+3b,3,AR1 x AR1 (as assumed) / 2-D P-spline,gain,1.09,1.078,0.9888
+3b,3,Smooth large-scale trend / RCBD ANOVA,gain,1.06,1.082,1.021
+3b,3,Smooth large-scale trend / AR1 x AR1 REML,gain,1.04,1.06,1.019
+3b,3,Smooth large-scale trend / 2-D P-spline,gain,1.04,1.052,1.011
+3b,3,Patchy short-range / RCBD ANOVA,gain,1.07,1.057,0.9879
+3b,3,Patchy short-range / AR1 x AR1 REML,gain,1.07,1.087,1.016
+3b,3,Patchy short-range / 2-D P-spline,gain,1.08,1.102,1.02
+3b,3,AR1 x AR1 (as assumed) / RCBD ANOVA,coverage_optimized,0.95,0.9596,1.01
+3b,3,AR1 x AR1 (as assumed) / AR1 x AR1 REML,coverage_optimized,0.92,0.9179,0.9977
+3b,3,AR1 x AR1 (as assumed) / 2-D P-spline,coverage_optimized,0.94,0.9367,0.9965
+3b,3,Smooth large-scale trend / RCBD ANOVA,coverage_optimized,0.95,0.9597,1.01
+3b,3,Smooth large-scale trend / AR1 x AR1 REML,coverage_optimized,0.92,0.9149,0.9945
+3b,3,Smooth large-scale trend / 2-D P-spline,coverage_optimized,0.93,0.9313,1.001
+3b,3,Patchy short-range / RCBD ANOVA,coverage_optimized,0.95,0.9576,1.008
+3b,3,Patchy short-range / AR1 x AR1 REML,coverage_optimized,0.92,0.9145,0.994
+3b,3,Patchy short-range / 2-D P-spline,coverage_optimized,0.93,0.9261,0.9958
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / RCBD ANOVA",rmse,3.02,3.067,1.016
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / AR1 x AR1 REML",rmse,3,3.23,1.077
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / AR1 x AR1 REML + stage-1 variances",rmse,3.03,3.079,1.016
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / RCBD ANOVA",rmse,2.66,2.699,1.015
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / AR1 x AR1 REML",rmse,2.61,2.741,1.05
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / AR1 x AR1 REML + stage-1 variances",rmse,2.53,2.625,1.038
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / RCBD ANOVA",coverage,0.94,0.9499,1.01
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / AR1 x AR1 REML",coverage,0.91,0.8987,0.9876
+3c,3,"Every 30 days (20, 50, 80, 110, 140) / AR1 x AR1 REML + stage-1 variances",coverage,0.93,0.9251,0.9947
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / RCBD ANOVA",coverage,0.95,0.9498,0.9998
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / AR1 x AR1 REML",coverage,0.92,0.9026,0.9811
+3c,3,"Bayesian L-optimal, 2A (40, 60, 70, 90, 140) / AR1 x AR1 REML + stage-1 variances",coverage,0.94,0.9228,0.9818
+3d,3,"Wald, 1.96",coverage,0.933,0.9295,0.9962
+3d,3,"t with 33 d.f., 2.03",coverage,0.942,0.9389,0.9967
+3d,3,"One simulated constant, 2.13",coverage,0.953,0.9499,0.9967
+3d,3,"Learned from the diagnostics, 1.55 to 2.64",coverage,0.952,0.9473,0.9951
+3d,3,"Wald, 1.96",half_width,0.995,0.9224,0.9271
+3d,3,"t with 33 d.f., 2.03",half_width,1.033,0.9575,0.9269
+3d,3,"One simulated constant, 2.13",half_width,1.076,1.004,0.9329
+3d,3,"Learned from the diagnostics, 1.55 to 2.64",half_width,1.057,0.9784,0.9256
+3d,3,AIC,all,0.678,0.655,0.9661
+3d,3,BIC,all,0.585,0.4775,0.8162
+3d,3,Classifier (Example 3D),all,0.83,0.895,1.078
+3d,3,AIC,plot effect only,0.938,0.9054,0.9653
+3d,3,BIC,plot effect only,1,1,1
+3d,3,Classifier (Example 3D),plot effect only,0.945,0.9054,0.9581
+3d,3,AIC,separable,0.873,0.7465,0.8551
+3d,3,BIC,separable,0.8,0.3028,0.3785
+3d,3,Classifier (Example 3D),separable,0.745,0.9155,1.229
+3d,3,AIC,non-separable,0.269,0.2,0.7435
+3d,3,BIC,non-separable,0.007,0,0
+3d,3,Classifier (Example 3D),non-separable,0.779,0.8546,1.097

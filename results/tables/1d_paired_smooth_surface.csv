@@ -1,0 +1,5 @@
+scenario,comparison,difference,se,fields_better,fields
+calm,learned - gp,-0.0018683,0.0035424,52,100
+calm,learned - nolib,0.01108,0.0024339,32,100
+rough,learned - gp,-0.032658,0.0066496,73,100
+rough,learned - nolib,0.010249,0.0053199,44,100

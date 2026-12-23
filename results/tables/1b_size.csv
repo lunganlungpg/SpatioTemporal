@@ -1,0 +1,4 @@
+layout,mean_variance,worst_ratio,worst_size,mean_size,share_size_above_6pct,share_layouts_worst_above_7.5pct,simulated_mean_size,theory_mean_size_same_layouts
+Random RCBD,0.39483,1.336,0.088219,0.050176,0.1972,0.908,0.052332,0.053222
+A-optimal for OLS,0.3456,0.93992,0.043493,0.033257,0,0,0.035423,0.033257
+Minimax spatially balanced,0.34782,0.93514,0.042984,0.033931,0,0,0.034829,0.033931

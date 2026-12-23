@@ -1,0 +1,5 @@
+rule,mse,minus_aic,se
+AIC,0.272,0,0
+BIC,0.27641,0.0044063,0.0044343
+Learned model choice,0.27111,-0.00088781,0.0036482
+Classifier's structure,0.27023,-0.0017736,0.0027282

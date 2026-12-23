@@ -1,0 +1,7 @@
+setting,value
+seed,13173.0
+rounds,3.0
+seasons_per_round,1200.0
+n_test,1000.0
+training_decisions,14400.0
+share_atypical,0.325

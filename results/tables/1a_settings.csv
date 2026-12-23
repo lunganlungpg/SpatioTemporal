@@ -1,0 +1,7 @@
+setting,value
+seed,13173
+n_fields,30
+n_random,50
+max_evals,20000
+surrogate_corr_min,0.78
+surrogate_corr_max,0.95

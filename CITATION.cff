@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: Spatio-temporal design of agricultural field experiments
+type: software
+authors:
+  - name: Lunganlung
+version: 0.2.0
+license: MIT
+date-released: 2026-12-23
+repository-code: https://github.com/lunganlungpg/SpatioTemporal
+keywords:
+  - design of experiments
+  - spatial statistics
+  - Bayesian optimal design
+  - field trials
