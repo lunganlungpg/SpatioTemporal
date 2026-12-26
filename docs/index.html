@@ -4,14 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spatio-temporal design of field experiments</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3.5' fill='%2300866c'/%3E%3Cg fill='%23fff'%3E%3Crect x='3' y='6.5' width='2.9' height='2.9'/%3E%3Crect x='6.6' y='6.5' width='2.9' height='2.9'/%3E%3Crect x='3' y='10.1' width='2.9' height='2.9'/%3E%3Crect x='6.6' y='10.1' width='2.9' height='2.9'/%3E%3Cpath d='M9 3.2A4.2 4.2 0 0 1 13 7.4 M11.6 6.4L13 7.6L14.1 6.2' fill='none' stroke='%23fff' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://lunganlungpg.github.io/SpatioTemporal/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunganlungpg.github.io/SpatioTemporal/">
+<meta property="og:title" content="Spatio-temporal design of field experiments">
+<meta property="og:description" content="Balance a layout, spread the varieties over the field and choose the flight dates, in your browser.">
+<meta property="og:image" content="https://lunganlungpg.github.io/SpatioTemporal/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spatio-temporal design of field experiments, with a picture from the page">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Balance a layout, spread the varieties over the field and choose the flight dates, in your browser.">
 <style>
-:root{--bg:#fff;--panel:#f7f7f5;--ink:#191919;--muted:#5f5f5f;--line:#dcdcd8;--grid:#e7e7e7;--s1:#257de0;--s2:#f47230;--s3:#00b894;--grey:#8d8d8d;--neg:244,114,48;--pos:37,125,224;--base:255,255,255}
-@media (prefers-color-scheme:dark){:root{--bg:#191919;--panel:#222;--ink:#efefef;--muted:#a8a8a8;--line:#3b3b3b;--grid:#303030;--s1:#338ced;--s2:#e76624;--s3:#00a888;--grey:#8a8a8a;--neg:231,102,36;--pos:51,140,237;--base:34,34,34}}
+:root{--bg:#fff;--panel:#f7f7f5;--ink:#191919;--muted:#5f5f5f;--line:#dcdcd8;--grid:#e7e7e7;--s1:#257de0;--s2:#f47230;--s3:#00b894;--grey:#8d8d8d;--neg:244,114,48;--pos:37,125,224;--base:255,255,255;--link:#1b6bc9}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--panel:#222;--ink:#efefef;--muted:#a8a8a8;--line:#3b3b3b;--grid:#303030;--s1:#338ced;--s2:#e76624;--s3:#00a888;--grey:#8a8a8a;--neg:231,102,36;--pos:51,140,237;--base:34,34,34;--link:#4b9cf2}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
 main{max-width:1040px;margin:0 auto;padding:32px 16px 64px}
 h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4em}h2{font-size:1.35rem;margin:2.4em 0 .3em;padding-top:.6em;border-top:1px solid var(--line)}
-p{max-width:46em;margin:.5em 0 1em}a{color:var(--s1)}
+p{max-width:46em;margin:.5em 0 1em}a{color:var(--link)}nav a{padding:4px 0}
 nav{font:14px system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:6px 18px;margin:1em 0}
 .demo{font:14px/1.45 system-ui,sans-serif;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px}
 .controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-bottom:12px}
@@ -143,7 +155,7 @@ function fSetup(){const m=+$("f-m").value,w=+$("f-w").value,k=+$("f-k").value,s=
  F.info=F.z.map((z,i)=>{const A=.95+.05*z[0],kk=k*Math.exp(.3*z[1]),t0=F.mu[i%6]+8*z[2];const I=new Float64Array(25*6);F.grid.forEach((t,d)=>{const u=t-t0,p=1/(1+Math.exp(-kk*u)),q=p*(1-p),J=[p,A*u*q,-A*kk*q],c=4/(s*s);let n=d*6;for(let a=0;a<3;a++)for(let b=a;b<3;b++)I[n++]=c*J[a]*J[b]});return{I,P:[400,0,0,1/(.3*kk)**2,0,1/64]}})}
 function fVar(ix){let tot=0;for(const{I,P}of F.info){let a=P[0],b=0,c=0,d=P[3],e=0,f=P[5];for(const i of ix){const o=i*6;a+=I[o];b+=I[o+1];c+=I[o+2];d+=I[o+3];e+=I[o+4];f+=I[o+5]}tot+=(a*d-b*b)/(a*(d*f-e*e)-b*(b*f-c*e)+c*(b*e-c*d))}return tot/F.info.length}
 function fBest(){let b=Infinity,ix;for(const s of F.sch){const v=fVar(s);if(v<b){b=v;ix=s}}F.best={v:b,d:ix.map(i=>F.grid[i])}}
-function fDraw(){const s=svg("f-plot",720,330,"Canopy cover curves and flight dates"),X=t=>45+(t-15)/130*660,Y=y=>250-y*230;
+function fDraw(){const s=svg("f-plot",720,330,"Canopy cover curves and flight dates");s.setAttribute("role","group");const X=t=>45+(t-15)/130*660,Y=y=>250-y*230;
  for(const y of[0,.2,.4,.6,.8,1])s.append(el("line",{x1:45,x2:705,y1:Y(y),y2:Y(y),stroke:css("--grid")}),el("text",{x:38,y:Y(y)+4,"text-anchor":"end"},y));
  s.append(el("text",{x:0,y:12,class:"t"},"Canopy cover"),el("text",{x:375,y:326,"text-anchor":"middle",class:"t"},"days after sowing"));
  F.mu.forEach((m,g)=>{let d="";for(let t=15;t<=145;t+=2)d+=(d?"L":"M")+X(t).toFixed(1)+" "+Y(.95/(1+Math.exp(-F.k*(t-m)))).toFixed(1);const p=el("path",{d,fill:"none",stroke:css("--s1"),"stroke-width":2,opacity:.35+.13*g});p.append(el("title",{},`genotype ${g+1}: t0 = ${m.toFixed(1)} DAS`));s.append(p)});
@@ -161,4 +173,7 @@ for(const k in D){const o=document.createElement("option");o.value=k;o.textConte
 function rShow(){const d=D[$("r-sel").value];if(!d)return;$("r-out").replaceChildren(...d.tables.map(t=>{const w=document.createElement("div");w.className="scroll";const T=document.createElement("table");T.createCaption().textContent=t.name;const h=T.createTHead().insertRow();t.columns.forEach((c,j)=>{const x=document.createElement("th");x.scope="col";x.textContent=c;if(t.text.includes(j))x.className="l";h.append(x)});const b=T.createTBody();t.rows.forEach(r=>{const q=b.insertRow();r.forEach((v,j)=>{const c=q.insertCell();if(t.text.includes(j))c.className="l";c.textContent=v})});w.append(T);return w}))}
 $("r-sel").onchange=rShow;rShow();
 matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>{bDraw();zDraw();fDraw()});
+/* areas that scroll can be reached and moved with the keyboard */
+const reach=()=>document.querySelectorAll('.scroll,pre').forEach(e=>{const need=e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1;if(need&&e.tabIndex<0){e.tabIndex=0;e.setAttribute('role','region');e.setAttribute('aria-label',(e.closest('section')?.querySelector('h2')?.textContent||document.title).trim()+', scrolls')}else if(!need&&e.getAttribute('role')==='region'){e.removeAttribute('tabindex');e.removeAttribute('role');e.removeAttribute('aria-label')}});
+['load','resize','input','click'].forEach(e=>addEventListener(e,()=>setTimeout(reach,300)));
 </script></body></html>
